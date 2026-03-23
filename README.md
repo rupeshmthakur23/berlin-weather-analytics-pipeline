@@ -2,7 +2,7 @@
 
 An end-to-end Python and PostgreSQL data pipeline that ingests daily Berlin weather data from the Open-Meteo API, stores a raw layer and a processed analytics layer, validates data quality, and can be scheduled with GitHub Actions.
 
-![Pipeline Architecture](docs/architecture.png)
+![Berlin Weather Pipeline Architecture](docs/architecture.png)
 
 ## What this project demonstrates
 
